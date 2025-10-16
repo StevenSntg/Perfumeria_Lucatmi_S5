@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta principal - Tema elegante para perfumería -->
+    <color name="primary">#8B5CF6</color>           <!-- Púrpura elegante -->
+    <color name="primary_dark">#7C3AED</color>      <!-- Púrpura oscuro -->
+    <color name="primary_light">#A78BFA</color>     <!-- Púrpura claro -->
+
+    <color name="secondary">#EC4899</color>         <!-- Rosa vibrante -->
+    <color name="secondary_dark">#DB2777</color>    <!-- Rosa oscuro -->
+    <color name="secondary_light">#F9A8D4</color>   <!-- Rosa claro -->
+
+    <color name="accent">#F59E0B</color>            <!-- Dorado/Ámbar -->
+
+    <!-- Colores de fondo -->
+    <color name="background">#F9FAFB</color>        <!-- Gris muy claro -->
+    <color name="surface">#FFFFFF</color>           <!-- Blanco para cards -->
+    <color name="surface_variant">#F3F4F6</color>  <!-- Gris claro para variantes -->
+
+    <!-- Colores de texto -->
+    <color name="text_primary">#1F2937</color>      <!-- Texto principal oscuro -->
+    <color name="text_secondary">#6B7280</color>    <!-- Texto secundario gris -->
+    <color name="text_hint">#9CA3AF</color>         <!-- Texto hint más claro -->
+    <color name="text_on_primary">#FFFFFF</color>   <!-- Texto sobre primary -->
+
+    <!-- Colores de estado -->
+    <color name="success">#10B981</color>           <!-- Verde éxito -->
+    <color name="error">#EF4444</color>             <!-- Rojo error -->
+    <color name="warning">#F59E0B</color>           <!-- Amarillo advertencia -->
+    <color name="info">#3B82F6</color>              <!-- Azul información -->
+
+    <!-- Colores de borde y separadores -->
+    <color name="divider">#E5E7EB</color>           <!-- Divisor gris claro -->
+    <color name="border">#D1D5DB</color>            <!-- Borde gris -->
+
+    <!-- Colores con transparencia -->
+    <color name="overlay">#80000000</color>         <!-- Negro 50% transparente -->
+    <color name="scrim">#B3000000</color>           <!-- Negro 70% transparente -->
+
+    <!-- Colores específicos de la app -->
+    <color name="splash_background">#8B5CF6</color> <!-- Fondo splash -->
+    <color name="button_disabled">#D1D5DB</color>   <!-- Botón deshabilitado -->
+</resources>

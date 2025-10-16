@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Perfumería Lucatmi</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_title">Perfumería Lucatmi</string>
+    <string name="splash_subtitle">Tu fragancia perfecta</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Bienvenido</string>
+    <string name="login_subtitle">Inicia sesión para continuar</string>
+    <string name="login_email">Correo electrónico</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="login_forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="login_no_account">¿No tienes cuenta?</string>
+    <string name="login_register">Regístrate aquí</string>
+
+    <!-- Register Screen -->
+    <string name="register_title">Crear Cuenta</string>
+    <string name="register_subtitle">Únete a Perfumería Lucatmi</string>
+    <string name="register_name">Nombre completo</string>
+    <string name="register_email">Correo electrónico</string>
+    <string name="register_phone">Teléfono (opcional)</string>
+    <string name="register_password">Contraseña</string>
+    <string name="register_confirm_password">Confirmar contraseña</string>
+    <string name="register_button">Crear Cuenta</string>
+    <string name="register_have_account">¿Ya tienes cuenta?</string>
+    <string name="register_login">Inicia sesión aquí</string>
+    <string name="register_terms">Al registrarte, aceptas nuestros términos y condiciones</string>
+
+    <!-- Validations -->
+    <string name="validation_email_empty">El correo electrónico es requerido</string>
+    <string name="validation_email_invalid">Ingresa un correo electrónico válido</string>
+    <string name="validation_password_empty">La contraseña es requerida</string>
+    <string name="validation_password_short">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="validation_name_empty">El nombre es requerido</string>
+    <string name="validation_passwords_mismatch">Las contraseñas no coinciden</string>
+
+    <!-- Messages -->
+    <string name="message_login_success">Bienvenido de nuevo</string>
+    <string name="message_login_error">Credenciales incorrectas</string>
+    <string name="message_register_success">Cuenta creada exitosamente</string>
+    <string name="message_register_error">Error al crear la cuenta</string>
+    <string name="message_email_exists">Este correo ya está registrado</string>
+
+    <!-- Common -->
+    <string name="common_ok">Aceptar</string>
+    <string name="common_cancel">Cancelar</string>
+    <string name="common_yes">Sí</string>
+    <string name="common_no">No</string>
+    <string name="common_error">Error</string>
+    <string name="common_success">Éxito</string>
+    <string name="common_loading">Cargando…</string>
+
+    <!-- Hints -->
+    <string name="hint_email">ejemplo@correo.com</string>
+    <string name="hint_password">••••••••</string>
+    <string name="hint_name">Juan Pérez</string>
+    <string name="hint_phone">+51 999 999 999</string>
+</resources>
